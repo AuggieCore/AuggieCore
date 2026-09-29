@@ -73,8 +73,15 @@
 ( ˃` ⩌ ´˂ )
 <div></div>
 <div align="center"> ㅤArt Corner !
-⠀<div></div>
-⠀
+
 <div align="center"> <img src=https://file.garden/agOhD9NWGgx4Co9S/IMG_5099-removebg-preview.png width=250>
 
  [Click me for art!](https://augart.straw.page)
+ ⠀<div></div>
+
+
+  <div></div>
+  <img width="830" height="308" alt="Screenshot 2026-09-29 142816" src="https://github.com/user-attachments/assets/65850e5c-81bf-4d08-be73-1515f5875366" />
+
+
+⠀LAMO, WHY DOSE GOOGLE KNOW THIS??
