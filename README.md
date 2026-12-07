@@ -5,7 +5,7 @@ $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽�
     <div align="center">   ⠀<img src="https://visitor-badge.laobi.icu/badge?page_id=aAuggieCore.AuggieCore&left_color=blue&right_color=lightblue&left_text=GUESTS!&style=flat_square"/> ꒰ <img src=https://file.garden/agOhD9NWGgx4Co9S/26d39b36.gif> ꒱ 
 
 <div></div>
- <div align="center"> ・・・・・
+ <div align="center"> $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽゛ "}$$ 
    <div></div>
 <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_02af56eb2df4f85f07ca1ad2bbd83a77_a3c36ae2_100.png> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_7db8a0a41fbee7c70ba043b7f099c260_e2418330_100.png>
 
