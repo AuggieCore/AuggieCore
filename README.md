@@ -1,6 +1,6 @@
 # <div align="center"> ﹒ 𖧧　𓏼  " Fleeting as the bubbles that he conjured. " <img src=https://file.garden/agOhD9NWGgx4Co9S/697f199d.gif>
 
-<img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280%20(3).png><img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280%20(3).png>
+<div align="center"> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280%20(3).png><img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280%20(3).png>
 
 
 
