@@ -26,7 +26,3 @@ $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽�
  ⠀ ⠀<div></div>
  ⠀ ⠀
  <img src=https://file.garden/agOhD9NWGgx4Co9S/c10c09979f54738f1174515689365a78.png hight=250 width =250>
-
-
- 
-<div align="center"> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280%20(3).png><img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280%20(3).png>
