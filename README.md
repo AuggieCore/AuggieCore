@@ -13,5 +13,4 @@ $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽�
 
 <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_02af56eb2df4f85f07ca1ad2bbd83a77_a3c36ae2_100.png> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_7db8a0a41fbee7c70ba043b7f099c260_e2418330_100.png>
 
-𝔹𝕐𝕀. Hello, My name is Auggie and im a minor who's in high school! I have Autism, ADHD, and Dyslexia, and have been diagnosed for three years. Sometimes I talk in the third person, just like Faust. I have a strong connection to Faust; you can say I Kin Faust in a way! ꉂ(ˊᗜˋ*)♡
- ⠀<img src=https://file.garden/agOhD9NWGgx4Co9S/305281ad.gif width=15> ⠀؛  𝕀ℕ𝔽𝕆 ♡ ꒰ 🪽 ꒱⠀ ⠀ ⠀  I love my male wife lasagna<img src=https://file.garden/agOhD9NWGgx4Co9S/u21eDFJ.gif>
+𝔹𝕐𝕀. Hello, My name is Augustine but feel free to call me Auggie or Caesar! I have Autism, ADHD, and Dyslexia, and have been diagnosed for three years. I have a very difficult time spelling and pronouncing my words correctly, so don’t point it out unless you're a VERY close friend.
