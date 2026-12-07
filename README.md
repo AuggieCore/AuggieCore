@@ -1,4 +1,5 @@
 # <div align="center"> ﹒ 𖧧　𓏼  " Fleeting as the bubbles that he conjured. " <img src=https://file.garden/agOhD9NWGgx4Co9S/697f199d.gif>
+<div></div> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_c5f7d1687429233b674c41f39b667fcd_9c89d520_1280.png>
 $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽゛ "}$$ 
   <br>
  <div align="center">  <img src=https://file.garden/agOhD9NWGgx4Co9S/PPP_Caesar3_Shock.png>
