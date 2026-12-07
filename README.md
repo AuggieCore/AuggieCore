@@ -1,6 +1,5 @@
 # <div align="center"> ﹒ 𖧧　𓏼  " Fleeting as the bubbles that he conjured. " <img src=https://file.garden/agOhD9NWGgx4Co9S/697f199d.gif>
-$${\color{lightblue}" How\space does\space\space it\space appear, my\space form\space in\space your\space eyes?
-Perhaps\space  within\space  the\space  clockwork\space  of\space  time\space  the\space  answer lies? "}$$ 
+$${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽゛ "}$$ 
   <br>
  <div align="center">  <img src=https://file.garden/agOhD9NWGgx4Co9S/PPP_Caesar3_Shock.png>
     <div align="center">   ⠀<img src="https://visitor-badge.laobi.icu/badge?page_id=aAuggieCore.AuggieCore&left_color=blue&right_color=lightblue&left_text=GUESTS!&style=flat_square"/> ꒰ <img src=https://file.garden/agOhD9NWGgx4Co9S/26d39b36.gif> ꒱ 
