@@ -15,3 +15,13 @@ $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽�
 
 𝔹𝕐𝕀. Hello, My name is Augustine but feel free to call me Auggie or Caesar! I have Autism, ADHD, and Dyslexia, and have been diagnosed for three years. I have a very difficult time spelling and pronouncing my words correctly, so don’t point it out.
 <div></div>
+ ⠀ ⠀
+ <img src=https://file.garden/agOhD9NWGgx4Co9S/dc92ff7f.png>⠀ ⠀
+  <br>
+     <div> 🌙 : Offtab . DNIUCF . Menu (Don't use it that much)
+     <br>
+     ⛔️ : Online . Int . (Mainly use)
+      <br>
+       ⠀
+ ⠀ ⠀<div></div>
+ ⠀ ⠀
