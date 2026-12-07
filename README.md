@@ -13,4 +13,5 @@ $${\color{lightblue}"  𝄞    ⧽ㅤAuggie\space / Augustine\space   ◞  🪽�
 
 <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_02af56eb2df4f85f07ca1ad2bbd83a77_a3c36ae2_100.png> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_7db8a0a41fbee7c70ba043b7f099c260_e2418330_100.png>
 
-𝔹𝕐𝕀. Hello, My name is Augustine but feel free to call me Auggie or Caesar! I have Autism, ADHD, and Dyslexia, and have been diagnosed for three years. I have a very difficult time spelling and pronouncing my words correctly, so don’t point it out unless you're a VERY close friend.
+𝔹𝕐𝕀. Hello, My name is Augustine but feel free to call me Auggie or Caesar! I have Autism, ADHD, and Dyslexia, and have been diagnosed for three years. I have a very difficult time spelling and pronouncing my words correctly, so don’t point it out.
+<div></div>
